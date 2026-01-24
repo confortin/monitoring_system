@@ -1,6 +1,7 @@
 # monitoring_system
 
 execute o programa com o seguinte codigo no terminal:
+
 python -m monitoring_system.main
 
 Este projeto é uma simulação de um sistema embarcado em Python que monitora bateria e temperatura, trata falhas de sensores e ajusta seu comportamento conforme o estado do sistema.
